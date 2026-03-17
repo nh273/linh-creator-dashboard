@@ -1,9 +1,10 @@
 {
-  "scraped_at": "2026-03-17T00:50:00Z",
+  "scraped_at": "2026-03-16T15:00:00Z",
+  "previous_scrape": "2026-03-17T00:50:00Z",
   "account": {
     "handle": "linhdoingtoomuch",
     "display_name": "Linh Doing Too Much",
-    "followers": 444,
+    "followers": 449,
     "following": 71,
     "post_count": 9,
     "bio": "Digital creator\nNYC\nmaximize life, minimize regret\nwhat am I optimizing next?",
@@ -39,15 +40,15 @@
       "pillar": "Ski",
       "format": "Reel",
       "enemy_series": false,
-      "views": 671546,
-      "reach": 472905,
-      "interactions": 32164,
-      "likes": 11169,
-      "comments": 416,
-      "saves": 697,
-      "shares": 19687,
-      "follows": 318,
-      "engagement_rate": 4.79
+      "views": 673311,
+      "reach": 474968,
+      "interactions": 32288,
+      "likes": 11199,
+      "comments": 417,
+      "saves": 698,
+      "shares": 19779,
+      "follows": 322,
+      "engagement_rate": 4.80
     },
     {
       "title": "Places my enemy would take me in NYC vs places I'd go",
@@ -55,7 +56,7 @@
       "pillar": "NYC Life",
       "format": "Reel",
       "enemy_series": true,
-      "views": 8608,
+      "views": 8618,
       "reach": 6959,
       "interactions": 569,
       "likes": 248,
@@ -63,7 +64,7 @@
       "saves": 217,
       "shares": 92,
       "follows": 25,
-      "engagement_rate": 6.61
+      "engagement_rate": 6.60
     },
     {
       "title": "An East Coast powder day",
@@ -71,15 +72,15 @@
       "pillar": "Ski",
       "format": "Reel",
       "enemy_series": false,
-      "views": 3900,
-      "reach": 3200,
-      "interactions": 88,
-      "likes": 50,
-      "comments": 5,
-      "saves": 20,
-      "shares": 10,
-      "follows": 3,
-      "engagement_rate": 2.26
+      "views": 4014,
+      "reach": 2803,
+      "interactions": 84,
+      "likes": 77,
+      "comments": 0,
+      "saves": 0,
+      "shares": 7,
+      "follows": 11,
+      "engagement_rate": 2.09
     },
     {
       "title": "10-hour Tet Party in a Tiny NYC Apartment",
@@ -87,15 +88,15 @@
       "pillar": "Hosting",
       "format": "Reel",
       "enemy_series": false,
-      "views": 3300,
-      "reach": 2700,
-      "interactions": 88,
-      "likes": 55,
-      "comments": 8,
-      "saves": 15,
-      "shares": 8,
-      "follows": 2,
-      "engagement_rate": 2.67
+      "views": 3426,
+      "reach": 2484,
+      "interactions": 86,
+      "likes": 63,
+      "comments": 5,
+      "saves": 5,
+      "shares": 12,
+      "follows": 7,
+      "engagement_rate": 2.51
     },
     {
       "title": "The ski packing list nobody gave you",
@@ -103,15 +104,15 @@
       "pillar": "Ski",
       "format": "Reel",
       "enemy_series": false,
-      "views": 2400,
-      "reach": 2000,
-      "interactions": 69,
-      "likes": 40,
-      "comments": 5,
-      "saves": 15,
-      "shares": 7,
+      "views": 2514,
+      "reach": 1998,
+      "interactions": 67,
+      "likes": 44,
+      "comments": 11,
+      "saves": 9,
+      "shares": 3,
       "follows": 2,
-      "engagement_rate": 2.88
+      "engagement_rate": 2.67
     },
     {
       "title": "I'm down for anything",
@@ -135,7 +136,7 @@
       "pillar": "Ski",
       "format": "Reel",
       "enemy_series": false,
-      "views": 2000,
+      "views": 2100,
       "reach": 1700,
       "interactions": 55,
       "likes": 30,
@@ -143,7 +144,7 @@
       "saves": 8,
       "shares": 5,
       "follows": 2,
-      "engagement_rate": 2.75
+      "engagement_rate": 2.62
     },
     {
       "title": "Monday me would not recognize Sunday me",
